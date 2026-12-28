@@ -18,4 +18,4 @@ An editable KiCad and FreeCAD project of the Banana Pi BPI-M1S (ArmSoM Sige1), r
 
 Licence: none chosen yet. The schematic redraws ArmSoM's published drawing, whose licence is not stated, so ask ArmSoM before reusing it. The photographs in `reference_images/` are CC BY-SA, by Banana Pi.
 
-Large files (STEP assembly, STL, Gerbers) are stored with Git LFS.
+The largest file is the 32 MB STEP assembly. Everything is stored in plain Git, so no Git LFS is needed.
