@@ -51,7 +51,7 @@ for nm,f in F['lib'].items():
             if abs(p1['x']-cx)/L>=abs(-p1['y']-cy)/W: tx,ty=(min(x0,bx0) if dx<0 else max(x1,bx1))+dx*.45,-p1['y']; tri=[(tx,ty),(tx+dx*.6,ty-.35),(tx+dx*.6,ty+.35)]
             else: tx,ty=p1['x'],(min(-y1,by0) if dy<0 else max(-y0,by1))+dy*.45; tri=[(tx,ty),(tx-.35,ty+dy*.6),(tx+.35,ty+dy*.6)]
             o.append('(fp_poly (pts '+' '.join(f'(xy {f4(a)} {f4(b)})' for a,b in tri)+') (stroke (width 0.05) (type solid)) (fill yes) (layer "F.SilkS"))')
-    g=.05 if small else .15
+    g=.05 if small else .09
     if not nm.startswith('TP'): o.append(f'(fp_rect (start {f4(x0-g)} {f4(-y1-g)}) (end {f4(x1+g)} {f4(-y0+g)}) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))')
     else: o.append(f'(fp_circle (center 0 0) (end {f4(x1+g)} 0) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))')
     big=max((p['w']*p['h'] for p in P))

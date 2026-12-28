@@ -17,3 +17,5 @@ An editable KiCad and FreeCAD project of the Banana Pi BPI-M1S (ArmSoM Sige1), r
 `STATUS.md` says what is done and what comes next.
 
 Licence: none chosen yet. The schematic redraws the makers' published drawing, whose licence is not stated. Check with ArmSoM or Banana Pi before publishing this repository.
+
+Large files (STEP assembly, STL, Gerbers) are stored with Git LFS.

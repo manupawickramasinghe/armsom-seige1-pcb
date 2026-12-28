@@ -19,7 +19,7 @@ CONN={
 'hdmia19_hdmi_01a':('J2900',(37.66,113.89,52.66,126.04),6.2,'MUP H20030-01 drawing','verified'),
 'RJ45_RCHSP32_DW':('J2700',(55.91,110.89,72.11,126.09),6.9,'RCH-SP-32 drawing (11.1 mm tall, 4.2 mm below the board top)','verified'),
 'HYC107-USBC14-140':('J2200',(8.03,61.0,16.97,68.3),3.2,'photo measurement and common 16-pin receptacle size','probable'),
-'TFP09_MicroSD_PushPush':('J2100',(-66.7,62.66,-52.7,77.86),1.85,'MUP M6015-01 drawing, same pad pattern','probable'),
+'TFP09_MicroSD_PushPush':('J2100',(-39.215,62.66,-25.215,77.86),1.85,'MUP M6015-01 drawing, same pad pattern','probable'),
 'SMT_40_2_54MM':('CON3100',(32.6,64.26,83.4,69.34),8.6,'PZ2.54-2x20 drawing','verified'),
 'WF_0R8_3PLB':('CON3101',(1.3,85.0,3.3,89.6),2.85,'0801-03AB drawing','verified'),'WF_0R8_3PLB_v2':('CON3102',(1.3,78.9,3.3,83.5),2.85,'0801-03AB drawing','verified'),
 'WF_0R8_2PLB':('CON2200',(1.2,73.6,3.2,77.4),2.85,'0801-02AB drawing','verified')}
