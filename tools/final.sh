@@ -1,0 +1,1 @@
+cd /root/w; venv/bin/python -I scripts/stitch.py rt_final.txt rt_stitched.txt 2.5; scripts/mkboard.sh rt_stitched.txt 2>&1 | grep "tracks\|zones"; bash scripts/drc.sh > drc.txt; scripts/kc.sh python3 /w/scripts/fixup.py /p/banana_pi_m1s.kicad_pcb 2>&1 | tail -18; bash scripts/drc.sh > drc.txt; grep -A200 "^violations" drc.txt | cut -c1-420

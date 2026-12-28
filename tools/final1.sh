@@ -1,0 +1,1 @@
+cd /root/w; venv/bin/python -I scripts/stitch.py rt_final.txt rt_stitched.txt 2.5 | tail -1; scripts/mkboard.sh rt_stitched.txt 2>&1 | grep "tracks\|zones\|rror"; scripts/kc.sh python3 /w/scripts/fixup.py /p/banana_pi_m1s.kicad_pcb 2>&1 | grep merged

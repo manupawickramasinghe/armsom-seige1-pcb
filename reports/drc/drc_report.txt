@@ -1,0 +1,214 @@
+** Drc report for banana_pi_m1s.kicad_pcb **
+** Created on 2026-12-28T17:03:11 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 49 DRC violations **
+[npth_inside_courtyard]: NPTH inside courtyard
+    Local override; warning
+    @(67.3901 mm, 96.7263 mm): NPTH pad of J2502
+    @(72.2151 mm, 93.8155 mm): Footprint J2100
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; warning
+    @(68.8201 mm, 100.4063 mm): PTH pad H2 [GND] of J2502
+    @(72.2151 mm, 93.8155 mm): Footprint J2100
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; warning
+    @(68.8201 mm, 96.2262 mm): PTH pad H4 [GND] of J2502
+    @(72.2151 mm, 93.8155 mm): Footprint J2100
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(95.2050 mm, 40.0000 mm): Segment on Edge.Cuts
+    @(77.5400 mm, 41.2009 mm): Segment of J2900 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(95.2050 mm, 40.0000 mm): Segment on Edge.Cuts
+    @(92.7800 mm, 37.8400 mm): Segment of J2900 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(95.2050 mm, 40.0000 mm): Segment on Edge.Cuts
+    @(59.5753 mm, 46.6722 mm): Segment of J2501 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(95.2050 mm, 40.0000 mm): Segment on Edge.Cuts
+    @(72.9153 mm, 37.9979 mm): Segment of J2501 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(97.0050 mm, 42.0000 mm): Segment on Edge.Cuts
+    @(95.7900 mm, 44.0562 mm): Segment of J2700 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(115.6000 mm, 42.0000 mm): Segment on Edge.Cuts
+    @(112.2300 mm, 37.7900 mm): Segment of J2700 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(42.5400 mm, 102.0000 mm): Segment on Edge.Cuts
+    @(59.9100 mm, 103.1200 mm): Segment of J2502 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(42.5400 mm, 102.0000 mm): Segment on Edge.Cuts
+    @(69.0900 mm, 101.4612 mm): Segment of J2502 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(115.6000 mm, 42.0000 mm): Segment on Edge.Cuts
+    @(114.3848 mm, 44.0560 mm): Segment of J2800 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(130.7385 mm, 43.2615 mm): Arc on Edge.Cuts
+    @(130.8248 mm, 37.7898 mm): Segment of J2800 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(42.5409 mm, 42.5409 mm): Arc on Edge.Cuts
+    @(42.0300 mm, 46.6643 mm): Segment of J2500 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(95.2050 mm, 40.0000 mm): Segment on Edge.Cuts
+    @(55.3700 mm, 37.9900 mm): Segment of J2500 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(42.5400 mm, 102.0000 mm): Segment on Edge.Cuts
+    @(47.9100 mm, 103.1200 mm): Segment of J2200 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(42.5400 mm, 102.0000 mm): Segment on Edge.Cuts
+    @(57.0900 mm, 101.4612 mm): Segment of J2200 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(45.7500 mm, 76.1000 mm): PCB text 'HPOUT' on F.Silkscreen
+    @(44.9905 mm, 77.5041 mm): Polygon of CON3101 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(45.7500 mm, 82.8000 mm): PCB text 'FAN' on F.Silkscreen
+    @(44.9918 mm, 83.6232 mm): Polygon of CON3102 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(45.6960 mm, 87.9221 mm): Segment of U2203 on F.Silkscreen
+    @(45.7500 mm, 88.3000 mm): PCB text 'VRTC' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(44.9018 mm, 88.9382 mm): Polygon of CON2200 on F.Silkscreen
+    @(45.7500 mm, 88.3000 mm): PCB text 'VRTC' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(45.7500 mm, 88.3000 mm): PCB text 'VRTC' on F.Silkscreen
+    @(45.9996 mm, 87.9221 mm): Segment of U2203 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(49.6641 mm, 64.6420 mm): Polygon of U2400 on F.Silkscreen
+    @(50.3450 mm, 65.1431 mm): Segment of Y2400 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(128.2114 mm, 89.8081 mm): Polygon of J2602 on F.Silkscreen
+    @(127.8840 mm, 89.8081 mm): Pad 1 [Net-(C2608-Pad1)] of C2612 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(128.3384 mm, 78.7500 mm): Polygon of J2601 on F.Silkscreen
+    @(128.0110 mm, 78.7500 mm): Pad 1 [Net-(C2607-Pad1)] of C2609 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(128.3384 mm, 85.0499 mm): Polygon of J2600 on F.Silkscreen
+    @(127.8840 mm, 85.0499 mm): Pad 2 [Net-(C2600-Pad1)] of C2603 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(119.0187 mm, 71.7589 mm): Polygon of Y2600 on F.Silkscreen
+    @(118.4860 mm, 71.8559 mm): Pad 2 [WIFI_REG_ON_H] of R2603 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(45.7500 mm, 76.1000 mm): PCB text 'HPOUT' on F.Silkscreen
+    @(46.5172 mm, 75.1531 mm): Pad 5 [Net-(U2303-FB/OUT)] of U2303 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(45.7500 mm, 76.1000 mm): PCB text 'HPOUT' on F.Silkscreen
+    @(46.3061 mm, 77.7431 mm): Pad 1 [/GPIO and expansion/HPR] of TVS3103 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(46.3909 mm, 89.5621 mm): Polygon of U2203 on F.Silkscreen
+    @(46.2569 mm, 90.3161 mm): Pad 2 [Net-(U2203-OSCI)] of C2222 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(59.1160 mm, 91.6490 mm): Polygon of U2502 on F.Silkscreen
+    @(59.1191 mm, 92.1180 mm): Pad 1 [VCC5V0_USB_OTG] of R2526 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(80.6575 mm, 51.0532 mm): Polygon of J2900 on F.Silkscreen
+    @(80.9100 mm, 51.9128 mm): Pad 10 [HDMI_TX2P_PORT] of TVS2900 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(64.4285 mm, 93.5718 mm): Polygon of L2502 on F.Silkscreen
+    @(64.0723 mm, 93.9737 mm): Pad 2 [GND] of TVS2504 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(64.4285 mm, 93.5718 mm): Polygon of L2502 on F.Silkscreen
+    @(65.0005 mm, 93.9737 mm): Pad 1 [/USB/USB connectors and power switches/USB_OTG_DM_CON] of TVS2506 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(52.1971 mm, 52.6100 mm): Polygon of J2500 on F.Silkscreen
+    @(52.0650 mm, 53.4170 mm): Pad 1 [VCC5V0_USB1_HOST] of C2505 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(47.7279 mm, 54.0150 mm): Polygon of L2500 on F.Silkscreen
+    @(47.5384 mm, 53.5702 mm): Pad 1 [/USB/USB connectors and power switches/USB1_DP_CON] of TVS2501 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(49.6641 mm, 64.6420 mm): Polygon of U2400 on F.Silkscreen
+    @(49.9060 mm, 64.3742 mm): Pad 1 [GND] of C2403 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(62.8391 mm, 53.3400 mm): Polygon of L2501 on F.Silkscreen
+    @(63.3680 mm, 53.3152 mm): Pad 1 [/USB/USB connectors and power switches/USB2_DP_CON] of TVS2503 on F.Cu
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(122.2880 mm, 97.7281 mm): Segment of Q3101 on B.Silkscreen
+    @(123.5740 mm, 97.7631 mm): Segment of Q3103 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(122.2880 mm, 97.7281 mm): Segment of Q3101 on B.Silkscreen
+    @(123.5740 mm, 98.7254 mm): Segment of Q3103 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(121.0500 mm, 97.1081 mm): Polygon of Q3101 on B.Silkscreen
+    @(120.5180 mm, 96.7240 mm): Pad 1 [Net-(Q3101-Pad1)] of R3130 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(121.0500 mm, 97.1081 mm): Polygon of Q3101 on B.Silkscreen
+    @(120.5180 mm, 97.6242 mm): Pad 2 [GND] of R3130 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(120.7960 mm, 100.2831 mm): Polygon of Q3103 on B.Silkscreen
+    @(120.3331 mm, 100.2831 mm): Pad 1 [Net-(Q3103-Pad1)] of R3134 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(45.1380 mm, 75.1531 mm): Polygon of U3002 on B.Silkscreen
+    @(44.3872 mm, 74.9493 mm): Pad 2 [GND] of C3065 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(46.9610 mm, 79.8411 mm): Polygon of Q3104 on B.Silkscreen
+    @(47.4239 mm, 79.9021 mm): Pad 1 [Net-(Q3105-Pad1)] of R3136 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(87.9480 mm, 43.6301 mm): Polygon of U2100 on B.Silkscreen
+    @(88.2600 mm, 43.8001 mm): Pad 1 [VCC5V0_SYS] of C2100 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(85.2635 mm, 49.2801 mm): Polygon of Q2101 on B.Silkscreen
+    @(85.7629 mm, 49.8270 mm): Pad 3 [Net-(Q2102-Pad3)] of Q2102 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(50.3097 mm, 43.6802 mm): Polygon of U2500 on B.Silkscreen
+    @(51.4300 mm, 43.6431 mm): Pad 1 [VCC5V0_USB1_HOST] of C2501 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(67.8550 mm, 43.6878 mm): Polygon of U2501 on B.Silkscreen
+    @(68.9753 mm, 43.6507 mm): Pad 1 [VCC5V0_USB2_HOST] of C2508 on B.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

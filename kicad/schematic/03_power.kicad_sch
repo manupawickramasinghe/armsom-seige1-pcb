@@ -1,0 +1,108 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d1d03c28-58ca-57b4-ac5d-7d991e9dce01")
+	(paper "A4")
+	(title_block
+		(title "Power management")
+		(date "2026-12-28")
+		(rev "recon-1.2")
+		(company "Reconstruction of the Banana Pi M1S / ArmSoM Sige1")
+		(comment 1 "Sub-sheets of this function")
+		(comment 2 "Not made or approved by ArmSoM or Banana Pi")
+	)
+	(lib_symbols)
+	(sheet
+		(at 25 45)
+		(size 52 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "62f11617-fc8c-57be-a74f-a2dea5bd6921")
+		(property "Sheetname" "DC input, 5 V, 3.3 V, 1.8 V, RTC"
+			(at 25 44.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03a_dcin_5v_3v3_1v8_rtc.kicad_sch"
+			(at 25 71.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602/ad66a6a9-476e-5190-b2b5-bd185d4dbf85"
+					(page "17")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 87 45)
+		(size 52 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "728b6fae-265f-5cb8-878d-540a2f863ee6")
+		(property "Sheetname" "Core and DDR supplies"
+			(at 87 44.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03b_core_ddr_supplies.kicad_sch"
+			(at 87 71.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602/ad66a6a9-476e-5190-b2b5-bd185d4dbf85"
+					(page "18")
+				)
+			)
+		)
+	)
+)

@@ -1,0 +1,514 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d43212f8-5de7-5076-83a6-6af727de0602")
+	(paper "A3")
+	(title_block
+		(title "Banana Pi M1S / ArmSoM Sige1 reconstruction")
+		(date "2026-12-28")
+		(rev "recon-1.2")
+		(company "Reconstruction of the Banana Pi M1S / ArmSoM Sige1")
+		(comment 1 "Top sheet")
+		(comment 2 "Not made or approved by ArmSoM or Banana Pi")
+	)
+	(lib_symbols)
+	(text "Every connection comes from that drawing. Nothing was added except the power flags and no-connect marks that the rule check needs."
+		(exclude_from_sim no)
+		(at 25 156 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left)
+		)
+		(uuid "4973f3a8-7cb7-5f37-ae12-5390507ed55a")
+	)
+	(text "Global labels join the sheets by name, as the off-page arrows do in the original."
+		(exclude_from_sim no)
+		(at 25 162 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left)
+		)
+		(uuid "a2107a73-f5d8-5db0-adaa-85aff9f85299")
+	)
+	(text "Electrical source: the schematic PDF that ArmSoM and Banana Pi publish (V1.2, 2024-07-27), checked against V1.1."
+		(exclude_from_sim no)
+		(at 25 150 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left)
+		)
+		(uuid "eede15bc-b9e0-5c25-9799-58c645b1874f")
+	)
+	(sheet
+		(at 233 45)
+		(size 44 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0fa1737c-06ec-547b-8fa4-ff60450ee2fd")
+		(property "Sheetname" "USB"
+			(at 233 44.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematic/05_usb.kicad_sch"
+			(at 233 71.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602"
+					(page "22")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 77 95)
+		(size 44 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4d708b44-ff21-5d01-8ab3-e79ec9ef6ae4")
+		(property "Sheetname" "Wireless"
+			(at 77 94.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematic/07_wireless.kicad_sch"
+			(at 77 121.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602"
+					(page "26")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 77 45)
+		(size 44 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5870e8ff-a1e6-53fb-b78c-c346890286c4")
+		(property "Sheetname" "Memory and storage"
+			(at 77 44.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematic/02_memory_storage.kicad_sch"
+			(at 77 71.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25 45)
+		(size 44 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "845593ae-a81d-5a12-9cd7-d2ef8498f9c6")
+		(property "Sheetname" "Main SoC"
+			(at 25 44.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematic/01_main_soc.kicad_sch"
+			(at 25 71.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 233 95)
+		(size 44 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8d5d3e94-8de7-542d-96d4-3ccc8e70b614")
+		(property "Sheetname" "Miscellaneous"
+			(at 233 94.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematic/10_misc.kicad_sch"
+			(at 233 121.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602"
+					(page "29")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25 95)
+		(size 44 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "950c214d-23a5-5b2c-aab5-3fb358f47d04")
+		(property "Sheetname" "HDMI and display"
+			(at 25 94.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematic/06_hdmi.kicad_sch"
+			(at 25 121.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602"
+					(page "25")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 181 45)
+		(size 44 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9dd1a43c-2b67-55e8-bd4b-607bdbb70e0f")
+		(property "Sheetname" "Ethernet"
+			(at 181 44.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematic/04_ethernet.kicad_sch"
+			(at 181 71.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602"
+					(page "19")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 181 95)
+		(size 44 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a461440c-47d4-5bf6-baf0-777344147724")
+		(property "Sheetname" "Debug and programming"
+			(at 181 94.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematic/09_debug.kicad_sch"
+			(at 181 121.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602"
+					(page "28")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 129 45)
+		(size 44 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ad66a6a9-476e-5190-b2b5-bd185d4dbf85")
+		(property "Sheetname" "Power management"
+			(at 129 44.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematic/03_power.kicad_sch"
+			(at 129 71.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602"
+					(page "16")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 129 95)
+		(size 44 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ff2fe32e-572a-520c-9fb9-586ad0a0e227")
+		(property "Sheetname" "GPIO and expansion"
+			(at 129 94.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematic/08_gpio.kicad_sch"
+			(at 129 121.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602"
+					(page "27")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
