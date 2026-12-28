@@ -1,104 +1,13 @@
-(footprint "CRY2_3R20x1R50x0R90"
-	(version 20260206)
-	(generator "pcbnew")
-	(generator_version "10.0")
-	(layer "F.Cu")
-	(descr "Pads taken 1:1 from the maker placement drawing (DXF). Body: maker footprint name. Reconstruction, not a maker footprint file.")
-	(tags "sige1 reconstruction")
-	(property "Reference" "REF**"
-		(at 0 0 0)
-		(layer "F.Fab")
-		(uuid "5b0515bc-c5b5-429a-9df9-a6121a07de5e")
-		(effects
-			(font
-				(size 0.3 0.3)
-				(thickness 0.048)
-			)
-		)
-	)
-	(property "Value" "CRY2_3R20x1R50x0R90"
-		(at 0 1.7525 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "6cf9a533-8ce0-4037-bea6-c819350c7a13")
-		(effects
-			(font
-				(size 0.5 0.5)
-				(thickness 0.08)
-			)
-		)
-	)
-	(property "Datasheet" ""
-		(at 0 0 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "565422a3-a61f-4229-96c6-9e96e704451f")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Description" ""
-		(at 0 0 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "51302256-abd2-49b0-8f0d-035a441c676c")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(attr smd)
-	(duplicate_pad_numbers_are_jumpers no)
-	(fp_rect
-		(start -1.846 -1.0025)
-		(end 1.846 1.0025)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.CrtYd")
-		(uuid "4aa8e05a-193e-45d7-960f-7739f5f026f7")
-	)
-	(fp_poly
-		(pts
-			(xy -1.6 -0.75) (xy 1.6 -0.75) (xy 1.6 0.75) (xy -1.6 0.75) (xy -1.6 -0.75)
-		)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.Fab")
-		(uuid "70378ef6-fd50-4dae-ba6b-04de75ed7270")
-	)
-	(pad "1" smd rect
-		(at -1.2499 0)
-		(size 1.0922 1.905)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "af839ada-b852-481a-b674-65eac17a6783")
-	)
-	(pad "2" smd rect
-		(at 1.2499 0)
-		(size 1.0922 1.905)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "c1d87651-576d-4c87-8ee1-a3e52a781100")
-	)
-	(embedded_fonts no)
-	(model "${KIPRJMOD}/3d_models/CRY2_3R20x1R50x0R90.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
-)
+(footprint "CRY2_3R20x1R50x0R90" (version 20241229) (generator "pcbnew") (generator_version "9.0") (layer "F.Cu")
+(descr "Pads taken 1:1 from the maker placement drawing (DXF). Body: maker footprint name. Reconstruction, not a maker footprint file.") (tags "sige1 reconstruction")
+(property "Reference" "REF**" (at 0 0 0) (layer "F.Fab") (effects (font (size 0.30000000000000004 0.30000000000000004) (thickness 0.048))))
+(property "Value" "CRY2_3R20x1R50x0R90" (at 0 1.7525 0) (layer "F.Fab") (hide yes) (effects (font (size .5 .5) (thickness .08))))
+(property "Datasheet" "" (at 0 0 0) (layer "F.Fab") (hide yes) (effects (font (size 1 1) (thickness .15))))
+(property "Description" "" (at 0 0 0) (layer "F.Fab") (hide yes) (effects (font (size 1 1) (thickness .15))))
+(attr smd)
+(fp_poly (pts (xy -1.6 -0.75) (xy 1.6 -0.75) (xy 1.6 0.75) (xy -1.6 0.75) (xy -1.6 -0.75)) (stroke (width 0.05) (type solid)) (fill no) (layer "F.Fab"))
+(fp_rect (start -1.846 -1.0025) (end 1.846 1.0025) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
+(pad "1" smd rect (at -1.2499 0) (size 1.0922 1.905) (layers "F.Cu" "F.Mask" "F.Paste"))
+(pad "2" smd rect (at 1.2499 0) (size 1.0922 1.905) (layers "F.Cu" "F.Mask" "F.Paste"))
+(model "${KIPRJMOD}/3d_models/CRY2_3R20x1R50x0R90.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+(embedded_fonts no))

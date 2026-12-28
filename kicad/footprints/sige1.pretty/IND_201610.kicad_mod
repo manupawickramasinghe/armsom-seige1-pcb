@@ -1,124 +1,15 @@
-(footprint "IND_201610"
-	(version 20260206)
-	(generator "pcbnew")
-	(generator_version "10.0")
-	(layer "F.Cu")
-	(descr "Pads taken 1:1 from the maker placement drawing (DXF). Body: maker footprint name. Reconstruction, not a maker footprint file.")
-	(tags "sige1 reconstruction")
-	(property "Reference" "REF**"
-		(at 0 0 0)
-		(layer "F.Fab")
-		(uuid "78598256-7b74-46d3-9c62-debab296fba3")
-		(effects
-			(font
-				(size 0.6 0.6)
-				(thickness 0.096)
-			)
-		)
-	)
-	(property "Value" "IND_201610"
-		(at 0 1.65 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "43292435-8e78-43ca-aa99-a4bdd564758f")
-		(effects
-			(font
-				(size 0.5 0.5)
-				(thickness 0.08)
-			)
-		)
-	)
-	(property "Datasheet" ""
-		(at 0 0 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "5c157ef0-6737-4a8d-8b88-2a7205ed361e")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Description" ""
-		(at 0 0 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "fc553c28-aac8-4be1-b988-32c5ca3521d2")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(attr smd)
-	(duplicate_pad_numbers_are_jumpers no)
-	(fp_line
-		(start -0.1527 -0.92)
-		(end 0.1527 -0.92)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "f7f29623-6d24-4a83-bf1e-f07bdbfd13cf")
-	)
-	(fp_line
-		(start 0.1527 0.92)
-		(end -0.1527 0.92)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "eda5df7d-08d3-4f58-ae33-91ba1191349f")
-	)
-	(fp_rect
-		(start -1.2 -1)
-		(end 1.2 1)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.CrtYd")
-		(uuid "732a0115-26d2-4a9a-8c9f-ba8e509c286f")
-	)
-	(fp_poly
-		(pts
-			(xy -1 -0.8) (xy 1 -0.8) (xy 1 0.8) (xy -1 0.8) (xy -1 -0.8)
-		)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.Fab")
-		(uuid "d52579ad-3750-4870-b7d5-e2a53305df1a")
-	)
-	(pad "1" smd rect
-		(at -0.7 0)
-		(size 0.7 1.7)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "9135b897-de33-4282-8077-ef0083fea166")
-	)
-	(pad "2" smd rect
-		(at 0.7 0)
-		(size 0.7 1.7)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "ad551b0d-67af-4c71-a6ab-e75aeb08e6b6")
-	)
-	(embedded_fonts no)
-	(model "${KIPRJMOD}/3d_models/IND_201610.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
-)
+(footprint "IND_201610" (version 20241229) (generator "pcbnew") (generator_version "9.0") (layer "F.Cu")
+(descr "Pads taken 1:1 from the maker placement drawing (DXF). Body: maker footprint name. Reconstruction, not a maker footprint file.") (tags "sige1 reconstruction")
+(property "Reference" "REF**" (at 0 0 0) (layer "F.Fab") (effects (font (size 0.6000000000000001 0.6000000000000001) (thickness 0.096))))
+(property "Value" "IND_201610" (at 0 1.65 0) (layer "F.Fab") (hide yes) (effects (font (size .5 .5) (thickness .08))))
+(property "Datasheet" "" (at 0 0 0) (layer "F.Fab") (hide yes) (effects (font (size 1 1) (thickness .15))))
+(property "Description" "" (at 0 0 0) (layer "F.Fab") (hide yes) (effects (font (size 1 1) (thickness .15))))
+(attr smd)
+(fp_poly (pts (xy -1 -0.8) (xy 1 -0.8) (xy 1 0.8) (xy -1 0.8) (xy -1 -0.8)) (stroke (width 0.05) (type solid)) (fill no) (layer "F.Fab"))
+(fp_line (start -0.1527 -0.92) (end 0.1527 -0.92) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+(fp_line (start 0.1527 0.92) (end -0.1527 0.92) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+(fp_rect (start -1.14 -0.94) (end 1.14 0.94) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
+(pad "1" smd rect (at -0.7 0) (size 0.7 1.7) (layers "F.Cu" "F.Mask" "F.Paste"))
+(pad "2" smd rect (at 0.7 0) (size 0.7 1.7) (layers "F.Cu" "F.Mask" "F.Paste"))
+(model "${KIPRJMOD}/3d_models/IND_201610.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+(embedded_fonts no))

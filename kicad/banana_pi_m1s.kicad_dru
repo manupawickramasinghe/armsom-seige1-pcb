@@ -1,0 +1,13 @@
+(version 1)
+# Fine escape between the 0.5 mm pitch eMMC balls: 0.08 mm tracks and gaps, only here
+(rule "eMMC ball escape"
+  (condition "A.insideCourtyard('U2000') || B.insideCourtyard('U2000')")
+  (constraint clearance (min 0.08mm)))
+# The RJ45 shell slots sit next to the board cut-outs in the original footprint
+(rule "RJ45 shell pads at the cut-out"
+  (condition "A.memberOfFootprint('J2700') || A.memberOfFootprint('J2800') || B.memberOfFootprint('J2700') || B.memberOfFootprint('J2800')")
+  (constraint edge_clearance (min 0.1mm)))
+# The microSD socket has one shell pad next to the edge, at the maker's own position
+(rule "microSD shell pad at the edge"
+  (condition "A.memberOfFootprint('J2100') || B.memberOfFootprint('J2100')")
+  (constraint edge_clearance (min 0.05mm)))

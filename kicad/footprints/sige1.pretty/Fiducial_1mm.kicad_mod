@@ -1,0 +1,6 @@
+(footprint "Fiducial_1mm" (version 20241229) (generator "reconstruction") (layer "F.Cu")
+  (attr smd board_only exclude_from_pos_files exclude_from_bom)
+  (property "Reference" "FID**" (at 0 0 0) (layer "F.Fab") (effects (font (size 0.5 0.5) (thickness 0.08))))
+  (property "Value" "Fiducial_1mm" (at 0 0 0) (layer "F.Fab") (hide yes) (effects (font (size 1 1) (thickness 0.15))))
+  (pad "" smd circle (at 0 0) (size 1.016 1.016) (layers "F.Cu" "F.Mask") (solder_mask_margin 0.5) (clearance 0.5))
+)

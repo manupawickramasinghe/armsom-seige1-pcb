@@ -1,104 +1,13 @@
-(footprint "C1206"
-	(version 20260206)
-	(generator "pcbnew")
-	(generator_version "10.0")
-	(layer "F.Cu")
-	(descr "Pads taken 1:1 from the maker placement drawing (DXF). Body: standard package size (nominal). Reconstruction, not a maker footprint file.")
-	(tags "sige1 reconstruction")
-	(property "Reference" "REF**"
-		(at 0 0 0)
-		(layer "F.Fab")
-		(uuid "c632fa6a-598e-4467-b27d-a9dda7d3c772")
-		(effects
-			(font
-				(size 0.3 0.3)
-				(thickness 0.048)
-			)
-		)
-	)
-	(property "Value" "C1206"
-		(at 0 1.6255 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "74afb4cf-9a5e-489c-bc31-10eb4628f6eb")
-		(effects
-			(font
-				(size 0.5 0.5)
-				(thickness 0.08)
-			)
-		)
-	)
-	(property "Datasheet" ""
-		(at 0 0 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "8d872da3-fe7d-4148-98a7-1beb11d6fae5")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Description" ""
-		(at 0 0 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "b730544b-2977-4b54-b403-dbbc77855155")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(attr smd)
-	(duplicate_pad_numbers_are_jumpers no)
-	(fp_rect
-		(start -2.1455 -0.8755)
-		(end 2.1455 0.8755)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.CrtYd")
-		(uuid "81d34582-b373-467a-acc3-303cb12bed62")
-	)
-	(fp_poly
-		(pts
-			(xy -1.6 -0.8) (xy 1.6 -0.8) (xy 1.6 0.8) (xy -1.6 0.8) (xy -1.6 -0.8)
-		)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.Fab")
-		(uuid "5388c83f-3651-4565-b763-97348f3fb8a7")
-	)
-	(pad "1" smd rect
-		(at -1.397 0)
-		(size 1.397 1.651)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "6853e90b-b362-4b66-b0bf-27296acc7cec")
-	)
-	(pad "2" smd rect
-		(at 1.397 0)
-		(size 1.397 1.651)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "c8fec4d0-36ee-4f26-9f7f-613b8d7e3295")
-	)
-	(embedded_fonts no)
-	(model "${KIPRJMOD}/3d_models/C1206.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
-)
+(footprint "C1206" (version 20241229) (generator "pcbnew") (generator_version "9.0") (layer "F.Cu")
+(descr "Pads taken 1:1 from the maker placement drawing (DXF). Body: standard package size (nominal). Reconstruction, not a maker footprint file.") (tags "sige1 reconstruction")
+(property "Reference" "REF**" (at 0 0 0) (layer "F.Fab") (effects (font (size 0.30000000000000004 0.30000000000000004) (thickness 0.048))))
+(property "Value" "C1206" (at 0 1.6255 0) (layer "F.Fab") (hide yes) (effects (font (size .5 .5) (thickness .08))))
+(property "Datasheet" "" (at 0 0 0) (layer "F.Fab") (hide yes) (effects (font (size 1 1) (thickness .15))))
+(property "Description" "" (at 0 0 0) (layer "F.Fab") (hide yes) (effects (font (size 1 1) (thickness .15))))
+(attr smd)
+(fp_poly (pts (xy -1.6 -0.8) (xy 1.6 -0.8) (xy 1.6 0.8) (xy -1.6 0.8) (xy -1.6 -0.8)) (stroke (width 0.05) (type solid)) (fill no) (layer "F.Fab"))
+(fp_rect (start -2.1455 -0.8755) (end 2.1455 0.8755) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
+(pad "1" smd rect (at -1.397 0) (size 1.397 1.651) (layers "F.Cu" "F.Mask" "F.Paste"))
+(pad "2" smd rect (at 1.397 0) (size 1.397 1.651) (layers "F.Cu" "F.Mask" "F.Paste"))
+(model "${KIPRJMOD}/3d_models/C1206.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+(embedded_fonts no))
