@@ -13,5 +13,6 @@ Known gaps
 - Stack-up is assumed.
 - KiCad's window closed by itself once while refilling all zones and checking in one step (software graphics on the build machine). The same step passes from the command line.
 
-Not done
-- No remote repository. Nothing pushed. Needs the owner's yes and a choice of public or private.
+Next
+- Merge the first pull request.
+- Compare with a real board: thickness, markings, revision.
