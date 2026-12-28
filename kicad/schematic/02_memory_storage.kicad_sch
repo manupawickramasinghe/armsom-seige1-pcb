@@ -1,0 +1,154 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ba024294-4e6c-516f-82fe-14824701099a")
+	(paper "A4")
+	(title_block
+		(title "Memory and storage")
+		(date "2026-12-28")
+		(rev "recon-1.2")
+		(company "Reconstruction of the Banana Pi M1S / ArmSoM Sige1")
+		(comment 1 "Sub-sheets of this function")
+		(comment 2 "Not made or approved by ArmSoM or Banana Pi")
+	)
+	(lib_symbols)
+	(sheet
+		(at 149 45)
+		(size 52 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "20ceb3b9-c1d0-50e6-b076-9f668c8f1e63")
+		(property "Sheetname" "microSD"
+			(at 149 44.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02c_microsd.kicad_sch"
+			(at 149 71.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602/5870e8ff-a1e6-53fb-b78c-c346890286c4"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 87 45)
+		(size 52 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6d63b7d5-9201-5523-a630-a090fdbb00c3")
+		(property "Sheetname" "eMMC"
+			(at 87 44.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02b_emmc.kicad_sch"
+			(at 87 71.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602/5870e8ff-a1e6-53fb-b78c-c346890286c4"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25 45)
+		(size 52 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f75bd00f-7acd-51d0-80ed-7120e23ffd14")
+		(property "Sheetname" "LPDDR4X"
+			(at 25 44.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02a_lpddr4x.kicad_sch"
+			(at 25 71.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602/5870e8ff-a1e6-53fb-b78c-c346890286c4"
+					(page "13")
+				)
+			)
+		)
+	)
+)

@@ -1,0 +1,164 @@
+(footprint "TS_1088"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Pads taken 1:1 from the maker placement drawing (DXF). Body: TS-1088-AR020 datasheet. Reconstruction, not a maker footprint file.")
+	(tags "sige1 reconstruction")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "490954a5-3836-42b4-8c58-cd443e389a82")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.096)
+			)
+		)
+	)
+	(property "Value" "TS_1088"
+		(at 0 2.8 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fafd1fb5-2b6f-4e73-8390-c0b78a0bbf33")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a408b74e-5a19-4550-bc99-6b4ba5eec2c5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3731513e-f571-4771-8e03-139cb9fef835")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.57 -2.12)
+		(end 1.57 -2.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "79b16851-fa41-4e22-bfaf-6b96d9cf898d")
+	)
+	(fp_line
+		(start -1.57 -1.1105)
+		(end -1.57 -2.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6adf1ccf-b525-49e0-80af-99a10ef0982a")
+	)
+	(fp_line
+		(start -1.57 2.12)
+		(end -1.57 1.1105)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f7defef0-8efb-4ba5-9b97-165765835903")
+	)
+	(fp_line
+		(start 1.57 -2.12)
+		(end 1.57 -1.1105)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "444f5dd1-1ccf-46fa-b7ba-f1edaa7cb5be")
+	)
+	(fp_line
+		(start 1.57 1.1105)
+		(end 1.57 2.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "170ccfc2-8b64-47ac-ad6e-3070d61a3b49")
+	)
+	(fp_line
+		(start 1.57 2.12)
+		(end -1.57 2.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "52b09257-1442-4f6f-a9a6-fee0c9959d96")
+	)
+	(fp_rect
+		(start -2.898 -2.15)
+		(end 2.898 2.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "93355be4-548c-40b5-8def-ebd74780fca5")
+	)
+	(fp_poly
+		(pts
+			(xy -1.45 -2) (xy 1.45 -2) (xy 1.45 2) (xy -1.45 2) (xy -1.45 -2)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "38a5468c-8f10-422a-b30e-2a5e439d579d")
+	)
+	(pad "1" smd rect
+		(at -2.0749 0)
+		(size 1.3462 1.8034)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7f7ec9ea-ddc7-48f1-a430-747db4650846")
+	)
+	(pad "2" smd rect
+		(at 2.0749 0)
+		(size 1.3462 1.8034)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a4ed6822-aa0b-4966-94aa-356168665d38")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d_models/TS_1088.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

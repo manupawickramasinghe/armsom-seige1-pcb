@@ -1,0 +1,104 @@
+(footprint "L0603"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Pads taken 1:1 from the maker placement drawing (DXF). Body: standard package size (nominal). Reconstruction, not a maker footprint file.")
+	(tags "sige1 reconstruction")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "d888d52e-187a-4e1e-b15f-36028d4fe4dd")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.048)
+			)
+		)
+	)
+	(property "Value" "L0603"
+		(at 0 1.2064 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f17f419c-c0f3-4fbd-8f8a-f75559e2adbe")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "71e65700-2ccc-4a3e-a5e5-63dc9d2d7458")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "853716f0-c5d3-44c0-8111-f8721ee9329d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.193 -0.4564)
+		(end 1.193 0.4564)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "457ac84f-53a2-457b-8338-6ee0aeced4f9")
+	)
+	(fp_poly
+		(pts
+			(xy -0.8 -0.4) (xy 0.8 -0.4) (xy 0.8 0.4) (xy -0.8 0.4) (xy -0.8 -0.4)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3c4a11d2-50ac-4a9f-afed-924a89bb4be0")
+	)
+	(pad "1" smd rect
+		(at -0.762 0)
+		(size 0.762 0.8128)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "924d3cbc-ce6d-43c3-af2b-07ab2465e9aa")
+	)
+	(pad "2" smd rect
+		(at 0.762 0)
+		(size 0.762 0.8128)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "445707c9-dd1e-4e0e-9b27-2bfd499c7756")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d_models/L0603.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,4 @@
+(sym_lib_table (version 7)
+(lib (name "sige1") (type "KiCad") (uri "${KIPRJMOD}/symbols/sige1.kicad_sym") (options "") (descr "Symbols of the Sige1 reconstruction"))
+(lib (name "sige1_pwr") (type "KiCad") (uri "${KIPRJMOD}/symbols/sige1_pwr.kicad_sym") (options "") (descr "Power symbols"))
+)

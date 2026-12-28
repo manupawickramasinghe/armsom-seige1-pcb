@@ -1,0 +1,108 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "de412e5c-70e5-538b-b4d7-7e94ebc65bae")
+	(paper "A4")
+	(title_block
+		(title "USB")
+		(date "2026-12-28")
+		(rev "recon-1.2")
+		(company "Reconstruction of the Banana Pi M1S / ArmSoM Sige1")
+		(comment 1 "Sub-sheets of this function")
+		(comment 2 "Not made or approved by ArmSoM or Banana Pi")
+	)
+	(lib_symbols)
+	(sheet
+		(at 25 45)
+		(size 52 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4167b008-ed54-5162-85a6-ef4494b9f5b2")
+		(property "Sheetname" "USB 2.0 hub"
+			(at 25 44.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05a_usb_hub.kicad_sch"
+			(at 25 71.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602/0fa1737c-06ec-547b-8fa4-ff60450ee2fd"
+					(page "23")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 87 45)
+		(size 52 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7896ead7-44a6-5432-b84f-9e1c2c43e0dc")
+		(property "Sheetname" "USB connectors and power switches"
+			(at 87 44.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05b_usb_connectors.kicad_sch"
+			(at 87 71.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602/0fa1737c-06ec-547b-8fa4-ff60450ee2fd"
+					(page "24")
+				)
+			)
+		)
+	)
+)

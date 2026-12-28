@@ -1,0 +1,68 @@
+ERC report (2026-12-28T16:06:22, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+
+***** Sheet /Main SoC/
+
+***** Sheet /Main SoC/SoC power and ground/
+
+***** Sheet /Main SoC/SoC oscillator, PLL, PMUIO/
+
+***** Sheet /Main SoC/SoC DDR PHY/
+
+***** Sheet /Main SoC/SoC VCCIO1 and VCCIO2/
+
+***** Sheet /Main SoC/SoC USB and PCIe PHY/
+
+***** Sheet /Main SoC/SoC SARADC and OTP/
+
+***** Sheet /Main SoC/SoC HDMI PHY/
+
+***** Sheet /Main SoC/SoC audio codec, VDAC, FEPHY/
+
+***** Sheet /Main SoC/SoC VCCIO0, VCCIO3, VCCIO4/
+
+***** Sheet /Memory and storage/
+
+***** Sheet /Memory and storage/LPDDR4X/
+
+***** Sheet /Memory and storage/eMMC/
+
+***** Sheet /Memory and storage/microSD/
+
+***** Sheet /Power management/
+
+***** Sheet /Power management/DC input, 5 V, 3.3 V, 1.8 V, RTC/
+
+***** Sheet /Power management/Core and DDR supplies/
+
+***** Sheet /Ethernet/
+
+***** Sheet /Ethernet/1 GbE RTL8211F/
+
+***** Sheet /Ethernet/2.5 GbE RTL8125BG/
+
+***** Sheet /USB/
+
+***** Sheet /USB/USB 2.0 hub/
+
+***** Sheet /USB/USB connectors and power switches/
+
+***** Sheet /HDMI and display/
+
+***** Sheet /Wireless/
+
+***** Sheet /GPIO and expansion/
+
+***** Sheet /Debug and programming/
+
+***** Sheet /Miscellaneous/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

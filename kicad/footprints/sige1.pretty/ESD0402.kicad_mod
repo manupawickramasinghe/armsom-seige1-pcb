@@ -1,0 +1,104 @@
+(footprint "ESD0402"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Pads taken 1:1 from the maker placement drawing (DXF). Body: standard package size (nominal). Reconstruction, not a maker footprint file.")
+	(tags "sige1 reconstruction")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "582031ce-5dc8-447f-bf4d-e2837f0b290d")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.048)
+			)
+		)
+	)
+	(property "Value" "ESD0402"
+		(at 0 1.1048 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "91e31896-f992-4170-9aca-5d6eb4b8badb")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6c11a14f-f412-40aa-8b8e-cea3421c16f9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "68b2da4a-4f61-4365-b62a-28b589d161c0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.7543 -0.3548)
+		(end 0.7543 0.3548)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "44cf80fa-6fd8-4787-9885-fcff93a10869")
+	)
+	(fp_poly
+		(pts
+			(xy -0.5 -0.3) (xy 0.5 -0.3) (xy 0.5 0.3) (xy -0.5 0.3) (xy -0.5 -0.3)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "25317ad2-f0fc-4191-9605-45fa6bc7b079")
+	)
+	(pad "1" smd rect
+		(at -0.4249 0)
+		(size 0.5588 0.6096)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ee2ff578-fb80-4ab6-b83f-0f36526cbbfc")
+	)
+	(pad "2" smd rect
+		(at 0.4249 0)
+		(size 0.5588 0.6096)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "59beb8e8-34ce-4e5b-8670-2a2e6bc33dac")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d_models/ESD0402.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

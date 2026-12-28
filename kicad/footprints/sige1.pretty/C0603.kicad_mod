@@ -1,0 +1,104 @@
+(footprint "C0603"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Pads taken 1:1 from the maker placement drawing (DXF). Body: standard package size (nominal). Reconstruction, not a maker footprint file.")
+	(tags "sige1 reconstruction")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "90661318-afa4-44f7-90b5-c178568db7b7")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.048)
+			)
+		)
+	)
+	(property "Value" "C0603"
+		(at 0 1.25 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "630a4b5a-27bc-4d2a-9831-163d1076e599")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9536754d-cd06-4075-823d-cdda6db55eb6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5aee2a75-b68c-44e0-ae3d-7a032f41877c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.1501 -0.5)
+		(end 1.1501 0.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a5f69a46-aaf4-473f-a549-92098f1c6a6b")
+	)
+	(fp_poly
+		(pts
+			(xy -0.8 -0.4) (xy 0.8 -0.4) (xy 0.8 0.4) (xy -0.8 0.4) (xy -0.8 -0.4)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "dd90429e-3de8-417d-80aa-e0153448e4a8")
+	)
+	(pad "1" smd rect
+		(at -0.7 0)
+		(size 0.8002 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4f84ece5-5fff-4c2c-aec8-9fe2f1396abc")
+	)
+	(pad "2" smd rect
+		(at 0.7 0)
+		(size 0.8002 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0d7d8a80-d005-4b3b-a5fa-5b5892cfca0d")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d_models/C0603.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

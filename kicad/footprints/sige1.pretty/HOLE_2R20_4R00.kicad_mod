@@ -1,0 +1,77 @@
+(footprint "HOLE_2R20_4R00"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Pads taken 1:1 from the maker placement drawing (DXF). Body: none. Reconstruction, not a maker footprint file.")
+	(tags "sige1 reconstruction")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "3f6d5fad-339b-4eb2-9fb9-acffe56db29b")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.096)
+			)
+		)
+	)
+	(property "Value" "HOLE_2R20_4R00"
+		(at 0 2.8066 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "df3287dc-fcdd-417c-b1bd-d5c78e2dd480")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "861ca42c-9e22-40f6-ad1c-c67e03c625c2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "024f0c96-cd1d-45d4-979a-b0fbd8eb56c9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.1566 -2.1566)
+		(end 2.1566 2.1566)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "4e26cc2a-2099-4d5a-846c-d7ee53c37645")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 4.0132 4.0132)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "33840887-e7c4-4672-b872-4f265f93149e")
+	)
+	(embedded_fonts no)
+)

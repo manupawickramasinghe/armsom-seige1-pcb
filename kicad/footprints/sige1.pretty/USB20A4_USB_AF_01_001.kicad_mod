@@ -1,0 +1,212 @@
+(footprint "USB20A4_USB_AF_01_001"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Pads taken 1:1 from the maker placement drawing (DXF). Body: TT2090329 drawing. Reconstruction, not a maker footprint file.")
+	(tags "sige1 reconstruction")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "e15d4080-c617-4048-954f-cfee10d5a32e")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.096)
+			)
+		)
+	)
+	(property "Value" "USB20A4_USB_AF_01_001"
+		(at 0 3.2003 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5e4a1ba6-1ba7-409f-8067-a5b17b12c2df")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "81d58d1d-0809-4465-a084-549ce120b282")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d3bb06a1-e549-4b2c-afee-f4827a391e1f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6.667 -11.7697)
+		(end 6.673 -11.7697)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0efc2ef7-091a-4932-b5a0-77e648685fdf")
+	)
+	(fp_line
+		(start -6.667 -3.0954)
+		(end -6.667 -11.7697)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ea1008fb-4276-449f-be5b-e012cab17e04")
+	)
+	(fp_line
+		(start -6.667 2.5203)
+		(end -6.667 0.4144)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6abc8e1f-fd71-4c4d-9593-d2cb6a738e53")
+	)
+	(fp_line
+		(start 6.673 -11.7697)
+		(end 6.673 -3.0954)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "63a7a745-8121-4890-9f47-1858c7d774af")
+	)
+	(fp_line
+		(start 6.673 0.4144)
+		(end 6.673 2.5203)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "90d5d0a5-ca17-49ae-861c-ecd1254f4f8e")
+	)
+	(fp_line
+		(start 6.673 2.5203)
+		(end -6.667 2.5203)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1a8c1859-864b-4a58-b59e-0ab7a7205117")
+	)
+	(fp_poly
+		(pts
+			(xy 3.5001 2.8503) (xy 3.1501 3.4503) (xy 3.8501 3.4503)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "4693cf5c-bdd7-41a7-a5a9-c4b926185fad")
+	)
+	(fp_rect
+		(start -8.2366 -11.7997)
+		(end 8.2366 2.5503)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "62d495b4-37ef-4163-bd3f-4b81d31a4430")
+	)
+	(fp_poly
+		(pts
+			(xy -5.547 -11.6497) (xy 6.553 -11.6497) (xy 6.553 2.4003) (xy -6.547 2.4003) (xy -6.547 -10.6497)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "00ce9810-4627-4805-82ef-d0845808c444")
+	)
+	(pad "1" thru_hole rect
+		(at 3.5001 1.35)
+		(size 1.6256 1.6256)
+		(drill 0.92)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "51d52182-0879-451d-a313-bd28d0c74c86")
+	)
+	(pad "2" thru_hole circle
+		(at 1 1.35)
+		(size 1.6256 1.6256)
+		(drill 0.92)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9fd063d0-691b-413e-828e-0bb2509b2dee")
+	)
+	(pad "3" thru_hole circle
+		(at -1 1.35)
+		(size 1.6256 1.6256)
+		(drill 0.92)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "62d654b6-3038-45db-84be-0888008e2d7d")
+	)
+	(pad "4" thru_hole circle
+		(at -3.5001 1.35)
+		(size 1.6256 1.6256)
+		(drill 0.92)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "156289d4-375d-483a-872b-2ef0cdfe2eae")
+	)
+	(pad "5" thru_hole circle
+		(at -6.5499 -1.35)
+		(size 3.0734 3.0734)
+		(drill 2.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "555005fc-1e1a-4481-9e40-87681c3b2981")
+	)
+	(pad "6" thru_hole circle
+		(at 6.5499 -1.35)
+		(size 3.0734 3.0734)
+		(drill 2.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "22d35a77-1491-4013-8a4f-e7755ec46843")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d_models/USB20A4_USB_AF_01_001.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

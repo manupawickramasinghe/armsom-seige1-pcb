@@ -1,0 +1,430 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "251af8ee-6238-5275-b8d8-396faeeb1b58")
+	(paper "A4")
+	(title_block
+		(title "Main SoC")
+		(date "2026-12-28")
+		(rev "recon-1.2")
+		(company "Reconstruction of the Banana Pi M1S / ArmSoM Sige1")
+		(comment 1 "Sub-sheets of this function")
+		(comment 2 "Not made or approved by ArmSoM or Banana Pi")
+	)
+	(lib_symbols)
+	(sheet
+		(at 25 93)
+		(size 52 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "675652a8-523d-5ec1-803e-68cd4e7ddc4b")
+		(property "Sheetname" "SoC USB and PCIe PHY"
+			(at 25 92.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01e_soc_usb_pcie.kicad_sch"
+			(at 25 119.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602/845593ae-a81d-5a12-9cd7-d2ef8498f9c6"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 211 45)
+		(size 52 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7fb533d9-5a92-5354-953d-d1cd23a5aaac")
+		(property "Sheetname" "SoC VCCIO1 and VCCIO2"
+			(at 211 44.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01d_soc_vccio1_vccio2.kicad_sch"
+			(at 211 71.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602/845593ae-a81d-5a12-9cd7-d2ef8498f9c6"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 87 93)
+		(size 52 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9170f835-bd3b-5d55-b5a7-1be04d40ce9e")
+		(property "Sheetname" "SoC SARADC and OTP"
+			(at 87 92.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01f_soc_saradc_otp.kicad_sch"
+			(at 87 119.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602/845593ae-a81d-5a12-9cd7-d2ef8498f9c6"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 211 93)
+		(size 52 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9d0a5096-d351-5331-8466-ea27b1eaa2fe")
+		(property "Sheetname" "SoC audio codec, VDAC, FEPHY"
+			(at 211 92.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01h_soc_acodec_fephy.kicad_sch"
+			(at 211 119.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602/845593ae-a81d-5a12-9cd7-d2ef8498f9c6"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 149 45)
+		(size 52 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b07149de-7993-5a92-a9c5-94d6fff2b6b2")
+		(property "Sheetname" "SoC DDR PHY"
+			(at 149 44.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01c_soc_ddr_phy.kicad_sch"
+			(at 149 71.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602/845593ae-a81d-5a12-9cd7-d2ef8498f9c6"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 149 93)
+		(size 52 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d9ab8465-b5e5-5942-840c-27d37adbdcaf")
+		(property "Sheetname" "SoC HDMI PHY"
+			(at 149 92.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01g_soc_hdmi_phy.kicad_sch"
+			(at 149 119.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602/845593ae-a81d-5a12-9cd7-d2ef8498f9c6"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25 141)
+		(size 52 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "df044885-24d5-5206-9ecf-36ecf434b56f")
+		(property "Sheetname" "SoC VCCIO0, VCCIO3, VCCIO4"
+			(at 25 140.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01i_soc_vccio0_3_4.kicad_sch"
+			(at 25 167.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602/845593ae-a81d-5a12-9cd7-d2ef8498f9c6"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 87 45)
+		(size 52 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "efac4ba8-cddf-5cc3-8536-8b3eb3b4e626")
+		(property "Sheetname" "SoC oscillator, PLL, PMUIO"
+			(at 87 44.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01b_soc_osc_pll_pmuio.kicad_sch"
+			(at 87 71.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602/845593ae-a81d-5a12-9cd7-d2ef8498f9c6"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25 45)
+		(size 52 26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fdde12f7-3203-5fb2-894d-af7456978e1d")
+		(property "Sheetname" "SoC power and ground"
+			(at 25 44.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01a_soc_power.kicad_sch"
+			(at 25 71.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "banana_pi_m1s"
+				(path "/d43212f8-5de7-5076-83a6-6af727de0602/845593ae-a81d-5a12-9cd7-d2ef8498f9c6"
+					(page "3")
+				)
+			)
+		)
+	)
+)

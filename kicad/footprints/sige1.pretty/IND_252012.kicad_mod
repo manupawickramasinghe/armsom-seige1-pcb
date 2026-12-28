@@ -1,0 +1,124 @@
+(footprint "IND_252012"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Pads taken 1:1 from the maker placement drawing (DXF). Body: maker footprint name. Reconstruction, not a maker footprint file.")
+	(tags "sige1 reconstruction")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "dbe08a88-0dec-4404-a428-ef28d77320de")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.096)
+			)
+		)
+	)
+	(property "Value" "IND_252012"
+		(at 0 1.816 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aed94a56-63e4-43ed-9b14-1f47d9ed6d45")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "abb38e95-7dd1-49f0-b4bc-7d539d4491d6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0f0c7dcd-e39c-4060-a2a2-79c90618ca66")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.1522 -1.12)
+		(end 0.1522 -1.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "edf0494d-20bc-4130-a04c-bff5e38d374a")
+	)
+	(fp_line
+		(start 0.1522 1.12)
+		(end -0.1522 1.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1620ea91-2041-4ac3-9cb9-3b562b5c906b")
+	)
+	(fp_rect
+		(start -1.6715 -1.166)
+		(end 1.6715 1.166)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "732c1c38-d214-4ff4-bd01-71f778762707")
+	)
+	(fp_poly
+		(pts
+			(xy -1.25 -1) (xy 1.25 -1) (xy 1.25 1) (xy -1.25 1) (xy -1.25 -1)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "6588b60b-4edd-4bc1-9b5b-cde81a439959")
+	)
+	(pad "1" smd rect
+		(at -0.95 0)
+		(size 1.143 2.032)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3147bd3e-bc22-4dd4-96af-c60309793640")
+	)
+	(pad "2" smd rect
+		(at 0.95 0)
+		(size 1.143 2.032)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "90eaf90a-3308-4335-84d4-b3585a12f038")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d_models/IND_252012.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
